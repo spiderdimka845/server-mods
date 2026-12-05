@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "mods": [
+    {
+      "filename": "test-mod.jar",
+      "url": "https://example.com/test-mod.jar",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "remove": []
+}
