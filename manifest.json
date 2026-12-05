@@ -2,10 +2,10 @@
   "version": "1.0.0",
   "mods": [
     {
-      "filename": "test-mod.jar",
-      "url": "https://example.com/test-mod.jar",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      "filename": "mymod-1.0.jar",
+      "url": "https://raw.githubusercontent.com/ТВОЙ_НИК/server-mods/main/mymod-1.0.jar",
+      "sha256": "ТВОЙ_ХЕШ"
     }
   ],
-  "remove": ["test-mod.jar"]
+  "remove": []
 }
