@@ -3,7 +3,7 @@
   "mods": [
     {
       "filename": "kultcraft-42.jar",
-      "url": "https://raw.githubusercontent.com/spiderdimka845/server-mods/refs/heads/main/manifest.json",
+      "url": "https://github.com/spiderdimka845/server-mods/raw/refs/heads/main/kultcraft-42.jar",
       "sha256": "AF748630ECBC559E596FD5BB171802D212913C7A0AE7EA16FABF61BC9A663C40"
     }
   ],
