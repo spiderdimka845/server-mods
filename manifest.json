@@ -1,10 +1,20 @@
 {
-  "version": "1.0.0",
+  "version": "2026.12.07-2002",
   "mods": [
     {
-      "filename": "kultcraft-42.jar",
-      "url": "https://raw.githubusercontent.com/spiderdimka845/server-mods/main/kultcraft-42.jar",
-      "sha256": "AF748630ECBC559E596FD5BB171802D212913C7A0AE7EA16FABF61BC9A663C40"
+      "filename": "modmenu-15.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/ku5NivOP/modmenu-15.0.2.jar",
+      "sha256": "87a802ef196cae3bf94a6dd611e5b3cb7c94930fdaf27e9399e11931093ac7cd"
+    },
+    {
+      "filename": "placeholder-api-2.7.2+1.21.8.jar",
+      "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/1S1kjZ9W/placeholder-api-2.7.2%2B1.21.8.jar",
+      "sha256": "abc5676e95c2432662b858bd92def936c8dd41bca692864b39f32cc0013d63ac"
+    },
+    {
+      "filename": "fabric-api-0.136.1+1.21.8.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/g58ofrov/fabric-api-0.136.1%2B1.21.8.jar",
+      "sha256": "24c2c9c7fa1f969982ddf142a5f17b356b88a5eb1cb1ece9c287a588f3451233"
     }
   ],
   "remove": []
