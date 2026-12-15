@@ -1,28 +1,10 @@
 {
-  "version": "2026.12.14-1152",
+  "version": "2026.12.15-1035",
   "mods": [
     {
-      "filename": "sodium-fabric-0.7.3+mc1.21.8.jar",
-      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/7pwil2dy/sodium-fabric-0.7.3%2Bmc1.21.8.jar",
-      "sha256": "388323a88c22a56357ff3f6b782b446ceb47006122b6bd62a9ec81b22bef2d70",
-      "side": "client"
-    },
-    {
-      "filename": "fabric-api-0.136.1+1.21.8.jar",
-      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/g58ofrov/fabric-api-0.136.1%2B1.21.8.jar",
-      "sha256": "24c2c9c7fa1f969982ddf142a5f17b356b88a5eb1cb1ece9c287a588f3451233",
-      "side": "both"
-    },
-    {
-      "filename": "elytratrims-fabric-4.5.8+1.21.8.jar",
-      "url": "https://cdn.modrinth.com/data/XpzGz7KD/versions/KDzj6MmV/elytratrims-fabric-4.5.8%2B1.21.8.jar",
-      "sha256": "1e7e06068ee286791fd4318c2444b40ae8593ec60b3f17637a95a404e3599461",
-      "side": "both"
-    },
-    {
-      "filename": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
-      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
-      "sha256": "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b",
+      "filename": "kultcraft-42.jar",
+      "url": "https://raw.githubusercontent.com/spiderdimka845/server-mods/main/kultcraft-42.jar",
+      "sha256": "AF748630ECBC559E596FD5BB171802D212913C7A0AE7EA16FABF61BC9A663C40",
       "side": "both"
     }
   ],
