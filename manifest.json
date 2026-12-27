@@ -1,10 +1,208 @@
 {
-  "version": "2026.12.15-1136",
+  "version": "2026.12.27-2124",
   "mods": [
     {
+      "filename": "ArmorPoser-fabric-1.21.7-11.0.1 (1).jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/339faa40-ArmorPoser-fabric-1.21.7-11.0.1--1-.jar",
+      "sha256": "339faa40b12b412617979cf236d9596cf7f69ec6e6122746adaf864fbe07afa7",
+      "side": "both"
+    },
+    {
+      "filename": "c2me-fabric-mc1.21.8-0.3.4.0.0.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/32461938-c2me-fabric-mc1.21.8-0.3.4.0.0.jar",
+      "sha256": "324619388f402fbcacc2a11f4a9f3f363b38cfbc45448b6ebcbbbdeb39cefefe",
+      "side": "both"
+    },
+    {
+      "filename": "cicada-lib-0.14.3+1.21.6-1.21.8.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/fdad7531-cicada-lib-0.14.3-1.21.6-1.21.8.jar",
+      "sha256": "fdad7531c13f67a92f0affd13db01235af08cef37b87acef9ab61b5243d5305c",
+      "side": "both"
+    },
+    {
+      "filename": "cloth-config-19.0.147-fabric.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/d8a6dca9-cloth-config-19.0.147-fabric.jar",
+      "sha256": "d8a6dca9d0dad1fe44622a3c6a0348641934e3943c8d425a26f112bce6debfa2",
+      "side": "both"
+    },
+    {
+      "filename": "collective-1.21.8-8.11.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/848e5076-collective-1.21.8-8.11.jar",
+      "sha256": "848e50766b1d77d31bd4a5e5fdae2ff89944cc218f69a56f20a950d306b2b2cc",
+      "side": "both"
+    },
+    {
+      "filename": "colorful-books-1.5+1.21.6.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/1fb5c799-colorful-books-1.5-1.21.6.jar",
+      "sha256": "1fb5c799462e0fb45be69b5f3150e189f6bef80df6dadadaad5873ab039d076b",
+      "side": "both"
+    },
+    {
+      "filename": "Corgilib-Fabric-1.21.8-7.0.0.0.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/88e65546-Corgilib-Fabric-1.21.8-7.0.0.0.jar",
+      "sha256": "88e65546dce51950b8d64542ae0f7967045f43053047cbe65c660383a7b2f7d5",
+      "side": "both"
+    },
+    {
+      "filename": "CustomPlayerModels-Fabric-1.21.8-0.6.27a.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/c287bd73-CustomPlayerModels-Fabric-1.21.8-0.6.27a.jar",
+      "sha256": "c287bd73be3880d0cc5bf58eec58c6119b5281188d47254d56e77ce7d709714f",
+      "side": "both"
+    },
+    {
+      "filename": "do_a_barrel_roll-fabric-3.8.3+1.21.6.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/be915bd6-do_a_barrel_roll-fabric-3.8.3-1.21.6.jar",
+      "sha256": "be915bd66a1e76d6ad6cccbc6972de8da1b683ccaf414c05d5f65370b684b1be",
+      "side": "both"
+    },
+    {
+      "filename": "elytratrims-fabric-4.3.2+1.21.8.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/148cd3d3-elytratrims-fabric-4.3.2-1.21.8.jar",
+      "sha256": "148cd3d3579b99520204956a08788195cf5a433bcecbc421c8ad8743a001a96b",
+      "side": "both"
+    },
+    {
+      "filename": "fabric-api-0.136.1+1.21.8.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/24c2c9c7-fabric-api-0.136.1-1.21.8.jar",
+      "sha256": "24c2c9c7fa1f969982ddf142a5f17b356b88a5eb1cb1ece9c287a588f3451233",
+      "side": "both"
+    },
+    {
+      "filename": "fabric-language-kotlin-1.13.7+kotlin.2.2.21.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/77951963-fabric-language-kotlin-1.13.7-kotlin.2.2.21.jar",
+      "sha256": "77951963edd5d7d37ee4f174e37d46a871e45b973426f3b49d6725c819b4b8f2",
+      "side": "both"
+    },
+    {
+      "filename": "faewulf_lib-fabric-1.21.6-1.3.2.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/9b29c4e0-faewulf_lib-fabric-1.21.6-1.3.2.jar",
+      "sha256": "9b29c4e0bd4377a1eec8f7f3f27222bdc959fa4c5172a783f04a9176e141350f",
+      "side": "both"
+    },
+    {
+      "filename": "friendsandfoes-fabric-4.0.15+mc1.21.8.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/064933d1-friendsandfoes-fabric-4.0.15-mc1.21.8.jar",
+      "sha256": "064933d1483cb7b9387a8ad9a00e256e1220eeaab93b448903a878c6f537be58",
+      "side": "both"
+    },
+    {
+      "filename": "geckolib-fabric-1.21.8-5.2.2.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/bfd83c22-geckolib-fabric-1.21.8-5.2.2.jar",
+      "sha256": "bfd83c22698e41ff21b7bea4b42c7bdce04d52192ae3b59fc2106659a90e05e3",
+      "side": "both"
+    },
+    {
+      "filename": "iris-fabric-1.9.6+mc1.21.8.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/804f0cdf-iris-fabric-1.9.6-mc1.21.8.jar",
+      "sha256": "804f0cdf2d6a06baf5cd5b50c1c9cc1ec187bd3d394da4fee15c70d2b8dcccd0",
+      "side": "both"
+    },
+    {
+      "filename": "krypton-0.2.9.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/b866226b-krypton-0.2.9.jar",
+      "sha256": "b866226be1f60cf6b0650c41bb193becf30a7ec37c184519a37175cd9dcc63aa",
+      "side": "both"
+    },
+    {
       "filename": "kultcraft-42.jar",
-      "url": "https://raw.githubusercontent.com/spiderdimka845/server-mods/main/kultcraft-42.jar",
-      "sha256": "AF748630ECBC559E596FD5BB171802D212913C7A0AE7EA16FABF61BC9A663C40",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/7a668ba4-kultcraft-42.jar",
+      "sha256": "7a668ba40682ac9f53a2197e82e855dbf7c931ba24c00254b951a8fb589715fe",
+      "side": "both"
+    },
+    {
+      "filename": "libraryferret-fabric-1.21.8-4.0.0.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/cde91f30-libraryferret-fabric-1.21.8-4.0.0.jar",
+      "sha256": "cde91f304aeca534f773637f60b337ebc3fd6c859cd089ec7a51a6643be5004d",
+      "side": "both"
+    },
+    {
+      "filename": "mcw-holidays-1.1.2-mc1.21.8fabric.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/6585629b-mcw-holidays-1.1.2-mc1.21.8fabric.jar",
+      "sha256": "6585629b5fb6dc57f5c9e89163c375db768120a124ce690f347b70a58113dfb4",
+      "side": "both"
+    },
+    {
+      "filename": "modmenu-15.0.2.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/87a802ef-modmenu-15.0.2.jar",
+      "sha256": "87a802ef196cae3bf94a6dd611e5b3cb7c94930fdaf27e9399e11931093ac7cd",
+      "side": "both"
+    },
+    {
+      "filename": "Oh-The-Biomes-Weve-Gone-Fabric-4.0.2.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/47d25907-Oh-The-Biomes-Weve-Gone-Fabric-4.0.2.jar",
+      "sha256": "47d25907fea4b0e6c42c4ccb159b5479e8114baaeecebb41037159e50d486125",
+      "side": "both"
+    },
+    {
+      "filename": "Oh-The-Trees-Youll-Grow-fabric-1.21.10-8.0.2.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/34774d9a-Oh-The-Trees-Youll-Grow-fabric-1.21.10-8.0.2.jar",
+      "sha256": "34774d9a0c6340a8d22c197c216e29adc29440d8f9e4ff31ea289ac362747696",
+      "side": "both"
+    },
+    {
+      "filename": "piggyback-fabric-1.21.6-1.1.1.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/b9800958-piggyback-fabric-1.21.6-1.1.1.jar",
+      "sha256": "b98009582453480fed5774ed53a4d1f0528ac7b9085ae54077cc204bb43fb0b8",
+      "side": "both"
+    },
+    {
+      "filename": "ResourcefulLib-fabric-1.21.6-3.6.0.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/c4e2d9d9-ResourcefulLib-fabric-1.21.6-3.6.0.jar",
+      "sha256": "c4e2d9d957e0dc7fd7cbd25f7678e294c036a4c9f2505a7f744cdf376e6adeb5",
+      "side": "both"
+    },
+    {
+      "filename": "Scribble-1.6.4-mc1.21.8-fabric.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/1b99c1f4-Scribble-1.6.4-mc1.21.8-fabric.jar",
+      "sha256": "1b99c1f487e04f8538e77253287288e52a32aef232f56f0f761e0bfa5449a832",
+      "side": "both"
+    },
+    {
+      "filename": "sit-1.21.6-29.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/a69f2705-sit-1.21.6-29.jar",
+      "sha256": "a69f2705f481e2d1d16e663135a5b904415afe5bee832ed0fd79c5eb0e25d204",
+      "side": "both"
+    },
+    {
+      "filename": "skinrestorer-2.4.3+1.21.6-fabric.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/6b52ac34-skinrestorer-2.4.3-1.21.6-fabric.jar",
+      "sha256": "6b52ac34a3fa425024af592e24e2226b8c8f3c67e46339f2a3a49cc5cfb80626",
+      "side": "both"
+    },
+    {
+      "filename": "sodium-fabric-0.7.3+mc1.21.8 (1).jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/388323a8-sodium-fabric-0.7.3-mc1.21.8--1-.jar",
+      "sha256": "388323a88c22a56357ff3f6b782b446ceb47006122b6bd62a9ec81b22bef2d70",
+      "side": "both"
+    },
+    {
+      "filename": "Stoneforge-1.21.5-1.21.8-fabric.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/59bd0f7a-Stoneforge-1.21.5-1.21.8-fabric.jar",
+      "sha256": "59bd0f7aa5c6d650f7bb664cb55273d41b9a61214a46d4242ef88fca24aeeea8",
+      "side": "both"
+    },
+    {
+      "filename": "TerraBlender-fabric-1.21.8-6.0.0.3.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/0aee7155-TerraBlender-fabric-1.21.8-6.0.0.3.jar",
+      "sha256": "0aee7155a5b68d8e6fc4605d8e6c3ff8c4c47b8df591d8d5945d2106d753829f",
+      "side": "both"
+    },
+    {
+      "filename": "tl_skin_cape_fabric_1.21.6_1.21.8-1.381.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/81c4e474-tl_skin_cape_fabric_1.21.6_1.21.8-1.381.jar",
+      "sha256": "81c4e474d56e3003ff11c497bfc46370fc9d5f946fe500c148204b70262d980b",
+      "side": "both"
+    },
+    {
+      "filename": "voicechat-fabric-1.21.8-2.6.6.jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/fefbf1bc-voicechat-fabric-1.21.8-2.6.6.jar",
+      "sha256": "fefbf1bc1ab9618e93baedd46ab05799d89537484e553c0bfde357dc72e8d321",
+      "side": "both"
+    },
+    {
+      "filename": "yet_another_config_lib_v3-3.7.1+1.21.6-fabric (1).jar",
+      "url": "https://github.com/spiderdimka845/server-mods/releases/download/mods/7d71fbee-yet_another_config_lib_v3-3.7.1-1.21.6-fabric--1-.jar",
+      "sha256": "7d71fbee0e2ca0f38a475309d23c9d084cd68edd4be6544eecdb5aec1f36d1ed",
       "side": "both"
     }
   ],
